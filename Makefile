@@ -4,6 +4,9 @@ all : report/count_report.html
 
 clean :
 	rm -f results/isles.dat results/figure/isles.png   # add the other books
+	rm -f results/abyss.dat results/figure/abyss.png
+	rm -f results/last.dat results/figure/last.png
+	rm -f results/sierra.dat results/figure/sierra.png
 	rm -f report/count_report.html
 	rm -rf report/count_report_files
 
