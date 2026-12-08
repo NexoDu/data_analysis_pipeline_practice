@@ -49,3 +49,9 @@ Replace `runall.sh` with a "smarter" data analysis pipeline using GNU Make:
 - Quarto
 - Python 3.14, with the packages listed in `pyproject.toml` (`click`, `matplotlib`, `pandas`),
   installed with [uv](https://docs.astral.sh/uv/) from `uv.lock`
+
+## AI Statement
+I used ChatGPT for helping finishing this individual assignment 4. For the part 2 and 3.
+Example prompts:
+- When dealing with step 2, I'm stuck of the command: "git status". Why it appears 'command not found'?
+- For step 3, after writing rules, where should I run the command 'make all'?
